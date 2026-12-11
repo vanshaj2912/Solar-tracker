@@ -1,0 +1,12 @@
+# Day 30 demonstration checklist (tick with mentor)
+- [ ] Login as each of the 6 roles; show menu differences
+- [ ] Sales: create customer + site (show duplicate code rejected)
+- [ ] Supervisor: create installation with 3 components (show duplicate serial rejected); assign team + date; show history
+- [ ] Supervisor: handover checklist; save warranties; show invalid dates rejected; status In Progress → Completed
+- [ ] Service Coordinator: raise request, assign technician; show Due Services list
+- [ ] Technician: close own visit with findings/action/parts/acknowledgement; show other technician is blocked (403)
+- [ ] Accounts: service charges page
+- [ ] Reports: Installation report + Warranty report (print preview); totals match lists
+- [ ] Dashboard cards open the filtered lists
+- [ ] Explain tables/ERD, role matrix, one calculation (warranty status), one business-rule exception (cancel with open request / duplicate serial)
+- [ ] Hand over package + docs
